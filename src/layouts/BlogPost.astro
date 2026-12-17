@@ -53,8 +53,11 @@ const showToc = tocHeadings.length >= 3;
       <nav class="toc" aria-label="Table of contents">
         <p class="toc-title">Contents</p>
         <ol class="toc-list">
-          {tocHeadings.map(h => (
-            <li class:list={['toc-item', { 'toc-item--sub': h.depth === 3 }]}>
+          {tocHeadings.map((h, i) => (
+            <li
+              class:list={['toc-item', { 'toc-item--sub': h.depth === 3 }]}
+              value={h.depth === 2 ? tocHeadings.slice(0, i + 1).filter(t => t.depth === 2).length : undefined}
+            >
               <a href={`#${h.slug}`}>{h.text}</a>
             </li>
           ))}

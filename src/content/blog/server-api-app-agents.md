@@ -72,7 +72,7 @@ One of the key responsibilities of an app is to create and parse JSON that compl
     "preamble": "You are a coding assistant running inside pi, a coding agent harness. …",
     "tools":    "<tools>\n- read: Read file contents\n- bash: Execute bash commands (ls, grep, find, etc.)\n…</tools>",
     "rules":    "<rules>\n- Use bash for file operations like ls, rg, find\n- Use read to examine files instead of cat or sed.\n…</rules>",
-    "docs": "…", "project_context": "…", "cwd": "<cwd>\n/Users/esalum/Developer/HomeGateway\n</cwd>"
+    "docs": "…", "project_context": "…", "cwd": "<cwd>\n…\n</cwd>"
   },
   "toolsAdded": [
     { "name": "read", "description": "Read the contents of a file. …", "parameters": { … } },

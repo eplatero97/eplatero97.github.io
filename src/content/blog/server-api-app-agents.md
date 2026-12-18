@@ -1,5 +1,5 @@
 ---
-title: "App, API, Server: How Agents Actually Work"
+title: "App, API, Server: How They Work Together"
 pubDate: 2026-12-17
 description: "An app turns tokens into actions. An API standardizes the conversation. A server runs the model. Follow one real request through pi, the OpenAI API, and llama.cpp to see how they fit together."
 category: "AI"
